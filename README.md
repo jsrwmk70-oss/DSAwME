@@ -1,2 +1,23 @@
 # DSAwME
 My DSA learning journey in Java, featuring implementations, problem-solving approaches, and notes on core data structures and algorithms.
+
+
+"Future Me, if I ever forget how far i have come, this repository will remind me where i started."
+Some Solutions are elegant, some are elegant. Some are questionable, Some exist solely because i refused to give up after staring at screen for 40 minutes. 
+It is a public record of me wrestling with Data Structures & Algorithm.
+
+This repository contains:
+1) Arrays
+2) Strings
+3) Recursion
+4) Linked List
+5) Stacks & Queues
+6) Problem-solving approach & algorithms most importantly.
+
+The goal is to think how to learn.
+   *DAY-BY-DAY*         *PROBLEM-BY-PROBLEM*
+
+
+
+
+
