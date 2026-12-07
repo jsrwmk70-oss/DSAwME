@@ -12,12 +12,14 @@ This repository contains:
 3) Recursion
 4) Linked List
 5) Stacks & Queues
-6) Problem-solving approach & algorithms most importantly.
+6) Sorting Methods
+7) Problem-solving approach & algorithms most importantly.
 
 The goal is to think how to learn.
    *DAY-BY-DAY*         *PROBLEM-BY-PROBLEM*
+             *LEETCODE A DAY*
 
-
+By the end of 2027 June - Target->200 questions
 
 
 
