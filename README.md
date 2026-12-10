@@ -17,7 +17,7 @@ This repository contains:
 
 The goal is to think how to learn.
    *DAY-BY-DAY*         *PROBLEM-BY-PROBLEM*
-             *LEETCODE A DAY*
+             * One LEETCODE A DAY*
 
 By the end of 2027 June - Target->200 questions
 
