@@ -3,7 +3,7 @@ My DSA learning journey in Java, featuring implementations, problem-solving appr
 
 
 "Future Me, if I ever forget how far i have come, this repository will remind me where i started."
-Some Solutions are elegant, some are elegant. Some are questionable, Some exist solely because i refused to give up after staring at screen for 40 minutes. 
+Some Solutions are complicated, some are logical. Some are questionable, Some exist solely because i refused to give up after staring at screen for 40 minutes. 
 It is a public record of me wrestling with Data Structures & Algorithm.
 
 This repository contains:
