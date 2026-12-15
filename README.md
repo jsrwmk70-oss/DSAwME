@@ -5,7 +5,7 @@ My DSA learning journey in Java, featuring implementations, problem-solving appr
 "Future Me, if I ever forget how far i have come, this repository will remind me where i started."
 Some Solutions are complicated, some are logical. Some are questionable, Some exist solely because i refused to give up after staring at screen for 40 minutes. 
 It is a public record of me wrestling with Data Structures & Algorithm.
-
+Earlier I used to think that maybe programming isn't for me but because i never tried.
 
 I used to think that DSA isn't for me or maybe i'll never learn coding buttt..you only know once you try.
 This repository contains:
